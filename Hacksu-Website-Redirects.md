@@ -6,6 +6,6 @@ When this page is updated, a webhook gets sent to the website and automatically 
 Example below.
 
 ```
-/lesson https://github.com/hacksu/vps-discussion
+/lesson https://github.com/hacksu/discord.js-bot
 /bruh https://hacksu.com
 ```
