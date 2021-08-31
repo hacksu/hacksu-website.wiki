@@ -7,5 +7,5 @@ Example below.
 
 ```
 /lesson https://github.com/hacksu/HTML-CSS
-/bruh https://hacksu.com
+/career-fair https://www.kent.edu/career/event/fall-2021-career-exploration-fair
 ```
