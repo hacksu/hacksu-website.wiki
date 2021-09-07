@@ -6,7 +6,7 @@ When this page is updated, a webhook gets sent to the website and automatically 
 Example below.
 
 ```
-/lesson https://github.com/hacksu/HTML-CSS
+/lesson https://github.com/hacksu/git-and-gh-pages
 /career-fair https://www.kent.edu/career/event/fall-2021-career-exploration-fair
 /cs-discord https://discord.gg/JNeBC2Y
 ```
