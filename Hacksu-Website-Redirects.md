@@ -8,4 +8,5 @@ Example below.
 ```
 /lesson https://github.com/hacksu/vps-discussion
 /cs-discord https://discord.gg/JNeBC2Y
+/class-visit https://docs.google.com/presentation/d/1sS2Pi7408YOeLMft3SylKXyIhAGcQtutHmqKpZXxzoY/edit?usp=sharing
 ```
