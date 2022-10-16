@@ -10,4 +10,5 @@ Example below.
 /cs-discord https://discord.gg/JNeBC2Y
 /career-fair https://www.kent.edu/career/event/career-exploration-fair-spring-2022?event_gid=10986
 /class-visit https://docs.google.com/presentation/d/1sS2Pi7408YOeLMft3SylKXyIhAGcQtutHmqKpZXxzoY/edit?usp=sharing
+/deploy https://github.com/hacksu/digitalocean-deploy
 ```
