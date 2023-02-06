@@ -12,4 +12,5 @@ Current redirects:
 /class-visit https://docs.google.com/presentation/d/1sS2Pi7408YOeLMft3SylKXyIhAGcQtutHmqKpZXxzoY/edit?usp=sharing
 /deploy https://github.com/hacksu/digitalocean-deploy
 /react https://codepen.io/tobeofuse/pen/MWBqqPX?editors=1010
+/pika.png https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png
 ```
