@@ -1,9 +1,9 @@
 ### Hacksu Website Redirects
-Edit this page with each newline is a redirect that will occur on the website. 
+Edit this page, and each line that starts with a slash will become a redirect that will occur on the website.
 
-When this page is updated, a webhook gets sent to the website and automatically instructs it to fetch new changes. No need to re-deploy.
+It looks like the server automatically re-fetches this list when it receives any HTTP request and it's been more than 10 minutes since the last refresh. The relevant code is in `server/redirects.js`.
 
-Example below.
+Current redirects:
 
 ```
 /lesson https://github.com/hacksu/HTML-CSS
