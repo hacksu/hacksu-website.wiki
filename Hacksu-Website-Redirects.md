@@ -11,6 +11,6 @@ Current redirects:
 /career-fair https://www.kent.edu/career/event/career-exploration-fair-spring-2022?event_gid=10986
 /class-visit https://docs.google.com/presentation/d/1sS2Pi7408YOeLMft3SylKXyIhAGcQtutHmqKpZXxzoY/edit?usp=sharing
 /deploy https://github.com/hacksu/digitalocean-deploy
-/react https://codepen.io/tobeofuse/pen/MWBqqPX?editors=1010
+/react https://codepen.io/tobeofuse/pen/MWBqqPX?editors=0010&layout=left
 /pika.png https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png
 ```
