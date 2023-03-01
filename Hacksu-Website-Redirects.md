@@ -14,4 +14,5 @@ Current redirects:
 /react https://codepen.io/tobeofuse/pen/MWBqqPX?editors=0010&layout=left
 /pika.png https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png
 /express https://glitch.com/edit/#!/hacksu-express-template
+/leader https://forms.gle/iimJhKsWhafGS5g58
 ```
