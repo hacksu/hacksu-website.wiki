@@ -16,4 +16,5 @@ Current redirects:
 /express https://glitch.com/edit/#!/hacksu-express-template
 /leader https://forms.gle/iimJhKsWhafGS5g58
 /flutter https://dartpad.dev/?id=4c6d1ac27a3ea4a417fb1d10a294aaa6
+/horse.png https://res.cloudinary.com/dk-find-out/image/upload/q_80,w_1920,f_auto/MA_00600259_vpf1m0.jpg
 ```
