@@ -15,4 +15,5 @@ Current redirects:
 /pika.png https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png
 /express https://glitch.com/edit/#!/hacksu-express-template
 /leader https://forms.gle/iimJhKsWhafGS5g58
+/flutter https://dartpad.dev/?id=4c6d1ac27a3ea4a417fb1d10a294aaa6
 ```
