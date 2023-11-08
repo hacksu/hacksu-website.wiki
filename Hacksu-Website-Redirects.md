@@ -19,4 +19,5 @@ Current redirects:
 /horse.png https://res.cloudinary.com/dk-find-out/image/upload/q_80,w_1920,f_auto/MA_00600259_vpf1m0.jpg
 /turtles.jpg https://64.media.tumblr.com/97802b76778237b7a2f07e563b7e0c54/tumblr_pbczapdHRh1tcqhjho2_1280.png
 /floating.gif https://cdn.discordapp.com/attachments/1021551413442134077/1153562877861564486/Tumblr_l_807265962567258.gif
+/vue https://stackblitz.com/edit/vitejs-vite-6cfx2z?file=src%2Fcomponents%2FContentComponent.vue
 ```
